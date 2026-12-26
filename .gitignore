@@ -19,8 +19,9 @@ yarn-debug.log*
 yarn-error.log*
 .DS_Store
 
-# Internal project plan
+# Internal project plan & presenter runbook
 docs/PLAN.md
+workshop-guide/
 
 # Note: backend/dist/lambda-bundle.zip is intentionally NOT ignored
 # so the pre-built Lambda artifact is ready for live upload during the workshop.
