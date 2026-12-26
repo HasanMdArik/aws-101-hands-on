@@ -225,7 +225,7 @@ pnpm run dev:frontend
 ```
 
 To connect your local frontend to your deployed Lambda Function URL, choose any of these three options:
-1. Create `frontend/.env.local` with `NEXT_PUBLIC_LAMBDA_URL=https://<your-id>.lambda-url.ap-southeast-1.on.aws`
+1. Copy [`frontend/.env.example`](frontend/.env.example) to `frontend/.env.local` and set `NEXT_PUBLIC_LAMBDA_URL`
 2. Open `http://localhost:3000/?api=https://<your-id>.lambda-url.ap-southeast-1.on.aws`
 3. Click **Connection** in the header and paste your Function URL (saved in `localStorage`).
 
