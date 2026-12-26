@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Next.js build & static export outputs
+frontend/.next/
+frontend/out/
+
+# Local environment overrides
+.env
+.env*.local
+!.env.example
+
+# TypeScript incremental build info
+*.tsbuildinfo
+
+# Logs & OS metadata
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+
+# Internal project plan
+docs/PLAN.md
+
+# Note: backend/dist/lambda-bundle.zip is intentionally NOT ignored
+# so the pre-built Lambda artifact is ready for live upload during the workshop.
