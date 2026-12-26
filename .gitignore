@@ -24,3 +24,4 @@ docs/PLAN.md
 
 # Note: backend/dist/lambda-bundle.zip is intentionally NOT ignored
 # so the pre-built Lambda artifact is ready for live upload during the workshop.
+backend/dist/index.mjs
